@@ -169,9 +169,8 @@ scale_fill_scico_d <- function(
   }
 
   ggplot2::discrete_scale(
-    aesthetics,
-    "scico_d",
-    scico_discrete(alpha, begin, end, direction, palette),
+    aesthetics = aesthetics,
+    palette = scico_discrete(alpha, begin, end, direction, palette),
     ...
   )
 }
