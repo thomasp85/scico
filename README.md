@@ -30,7 +30,7 @@ devtools::install_github("thomasp85/scico")
 
 ## Palettes
 
-`scico` provides 39 different palettes, all of which are perceptually
+`scico` provides 42 different palettes, all of which are perceptually
 uniform and colourblind safe. An overview can be had with the
 `scico_palette_show()` function:
 
@@ -47,11 +47,11 @@ the `scico()` function:
 
 ``` r
 scico(30, palette = 'lapaz')
-#>  [1] "#190C64" "#1C176B" "#202272" "#212B79" "#243580" "#263D86" "#29478B"
-#>  [8] "#2C5091" "#2F5996" "#33619A" "#37699D" "#3D71A0" "#4479A1" "#4D81A2"
-#> [15] "#5688A4" "#608EA2" "#6B94A1" "#77999F" "#839E9C" "#90A198" "#9BA495"
-#> [22] "#A9A895" "#B7AD96" "#C7B59C" "#D7BEA6" "#E5C9B3" "#F0D4C3" "#F7DFD3"
-#> [29] "#FCE9E3" "#FEF2F2"
+#>  [1] "#1F0B57" "#211A63" "#22286F" "#253479" "#264083" "#264B8B" "#275692"
+#>  [8] "#286298" "#2A6C9C" "#2C759F" "#307DA0" "#3386A1" "#398DA2" "#4295A0"
+#> [15] "#4D9C9E" "#59A09B" "#67A596" "#75A991" "#84AA8B" "#92AC85" "#9FAE82"
+#> [22] "#ADB180" "#BCB582" "#CCBB89" "#DCC496" "#E8CDA8" "#F2D8BC" "#F9E1CF"
+#> [29] "#FDEAE0" "#FFF1F0"
 ```
 
 ## ggplot2 support

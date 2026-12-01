@@ -3,7 +3,6 @@
 \docType{package}
 \name{scico-package}
 \alias{scico-package}
-\alias{_PACKAGE}
 \title{scico: Colour Palettes Based on the Scientific Colour-Maps}
 \description{
 \if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
@@ -23,6 +22,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Thomas Lin Pedersen \email{thomasp85@gmail.com} (\href{https://orcid.org/0000-0002-5147-4711}{ORCID})
   \item Fabio Crameri
 }
 
