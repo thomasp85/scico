@@ -110,14 +110,14 @@ if (require('ggplot2')) {
     y = rep(seq_len(nrow(volcano)), ncol(volcano)),
     height = as.vector(volcano)
   )
-  
-  ggplot(volcano, aes(x = x, y = y, fill = height)) + 
-    geom_raster() + 
-    scale_fill_scico(palette = 'tokyo') 
-    
+
+  ggplot(volcano, aes(x = x, y = y, fill = height)) +
+    geom_raster() +
+    scale_fill_scico(palette = 'tokyo')
+
   ggplot(iris, aes(x=Petal.Width, y=Petal.Length)) +
-    geom_point(aes(color=Species), size=10) + 
-    scale_colour_scico_d() 
+    geom_point(aes(color=Species), size=10) +
+    scale_colour_scico_d()
 }
 
 }
