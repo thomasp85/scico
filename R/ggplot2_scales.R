@@ -15,6 +15,12 @@
 #' 
 #' @return A `ScaleContinuous` or `ScaleDiscrete` object that can be added to a
 #'   `ggplot` object
+#'
+#' @details
+#' When colour or fill is mapped to a `Date` variable, set `transform = "date"`
+#' on the continuous scale to show calendar dates in the legend. This argument
+#' is available in ggplot2 3.5.0 and later. Use `trans = "date"` with ggplot2
+#' 3.4.x.
 #'   
 #' @name ggplot2-scales
 #' @rdname ggplot2-scales
@@ -35,6 +41,13 @@
 #'   ggplot(iris, aes(x=Petal.Width, y=Petal.Length)) +
 #'     geom_point(aes(color=Species), size=10) + 
 #'     scale_colour_scico_d() 
+#' }
+#'
+#' if (require('ggplot2') && utils::packageVersion("ggplot2") >= "3.5.0") {
+#'   dates <- data.frame(day = as.Date("2023-01-01") + 0:9, value = 1:10)
+#'   ggplot(dates, aes(day, value, colour = day)) +
+#'     geom_point() +
+#'     scale_colour_scico(transform = "date")
 #' }
 #' 
 NULL
